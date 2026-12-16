@@ -27,10 +27,10 @@
 
 ## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=user&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> About Me
 
-- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> Running **[SPOKO SPACE](https://spoko.space)** — custom websites & web apps
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=building&color=0d87cd" align="absmiddle" /> I run **[SPOKO SPACE](https://spoko.space)**, a one-person business in Bielsko-Biała, for clients worldwide
 - <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=bolt&color=0d87cd" align="absmiddle" /> 15+ years of experience building for the web
-- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Focused on **performance** — hitting 90–100 in Google PageSpeed
-- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=map-pin&color=0d87cd" align="absmiddle" /> Based in Bielsko-Biała, working with clients worldwide
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=target&color=0d87cd" align="absmiddle" /> Focused on **[performance](https://spoko.space/core-web-vitals-optimization/)** — hitting 90–100 in Google PageSpeed
+- <img height="24" style="height:24px" src="https://github.spoko.space/icon?name=briefcase&color=0d87cd" align="absmiddle" /> What I take on: **[new builds from scratch](https://spoko.space/web-development/)**, **[moving WordPress to Astro](https://spoko.space/wordpress-to-astro/)** and **[technical SEO](https://spoko.space/technical-seo/)**
 
 ---
 
@@ -69,6 +69,17 @@
     </td>
   </tr>
 </table>
+
+---
+
+## <img height="30" style="height:30px" src="https://github.spoko.space/icon?name=book&color=0d87cd&circle=1&opacity=0.1" align="absmiddle" /> Writing
+
+- **[Do design skills fix AI-built pages? I tested four](https://spoko.space/blog/design-skills-for-ai-agents-tested/)**
+- **[7× Faster E2E Tests: Solving a Laravel Session Bug That Looked Like Flaky Playwright Tests](https://spoko.space/blog/playwright-laravel-parallel-e2e/)**
+- **[Migrating WordPress to Astro Without Losing a URL](https://spoko.space/blog/wordpress-to-astro-migration-gsmx/)**
+- **[SEO Tests in CI: How I Keep a Deploy From Breaking Indexing](https://spoko.space/blog/seo-tests-in-ci/)**
+
+More on the [blog](https://spoko.space/blog/).
 
 ---
 
